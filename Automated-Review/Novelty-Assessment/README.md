@@ -23,6 +23,7 @@ Novelty Assessment 不仅关注最终的“novel / not novel”判断，还包�
 | P0 | Automatic Reviewers Fail to Detect Faulty Reasoning in Research Papers: A New Counterfactual Evaluation Framework | TACL 2026 | [Paper](https://aclanthology.org/2026.tacl-1.22/) | N/A | automated-review, llm-as-reviewer, research-logic, soundness-evaluation, counterfactual-evaluation, reasoning-verification, paper-review-benchmark, read |
 | P0 | NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.11234) | N/A | novelty-assessment, llm-evaluation, benchmark, peer-review, evidence-grounding, verified-f1 |
 | P0 | MemoNoveltyAgent: A Historical Research Memory-Aware Agent Workflow for Paper Novelty Assessment | arXiv 2026 | [Paper](https://arxiv.org/abs/2603.20884) | [Official Code](https://github.com/SStan1/MemoNoveltyAgent) | novelty-assessment, research-memory, literature-retrieval, historical-memory, agent-workflow, evidence-grounding |
+| P0 | NoveltyScope: A Multi-Agent Research Assistant for Evidence-Grounded Novelty Assessment of Scientific Papers | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.22703) | N/A | novelty-assessment, multi-agent, evidence-grounding, literature-retrieval, contribution-comparison, adversarial-reasoning, novelty-scoring, read |
 
 ## 可维护主题
 
